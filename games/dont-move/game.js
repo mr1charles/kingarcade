@@ -1,0 +1,25 @@
+// Don't Move: hold to walk down the hall. When the lamp flickers, let go. It only sees things that move.
+KA.run(g => {
+  let d, phase, wait, night, goal, oil, sp, look, gone, step, bob, slips, fake;
+  const calm = () => { phase = 'dark'; wait = g.rnd(1.1, 3) * Math.max(.62, 1 - night * .06); fake = false; };
+  function nightStart() { d = 0; goal = 60 + night * 12; oil = 30 + night * 4; sp = 0; look = 0; calm(); wait = 2.4; }
+  return {
+    init() { night = 1; step = 0; bob = 0; gone = 0; slips = 0; nightStart(); g.lives = 1; g.lives = 0; }, tap() {},
+    update(dt) {
+      if (gone) { gone += dt; if (gone > .9) { gone = 0; g.end('It saw you move'); } return; }
+      const w = g.held; sp += ((w ? 5.4 : 0) - sp) * (1 - (w ? .06 : .00001) ** dt); d += sp * dt; bob += sp * dt * 1.9; g.score = (night - 1) * 100 + d / goal * 100; if (bob > step + 3.14) { step = bob; g.noise(.05, .13, 180, .7); } oil -= dt; wait -= dt;
+      if (oil <= 0) return g.end('The lamp went out');
+      if (phase === 'dark' && wait <= 0) { phase = 'flicker'; wait = Math.max(.42, .8 - night * .05); fake = night > 1 && Math.random() < .22; g.tone(90, .5, 'sawtooth', .08, 60); } else if (phase === 'flicker' && wait <= 0) { if (fake) calm(); else { phase = 'look'; wait = g.rnd(.8, 1.7); g.tone(1300, .5, 'sine', .06, 900); } } else if (phase === 'look') { look = Math.min(1, look + dt * 9); if (sp > .9 && look >= .95) { gone = .01; g.sfx('boom'); g.tone(900, .8, 'sawtooth', .22, 120); g.vibrate(200); g.shake(22); return; } if (wait <= 0) calm(); } if (phase !== 'look') look = Math.max(0, look - dt * 5);
+      if (d >= goal) { g.sfx('win'); g.float('Night ' + night + ' survived', 225, 240, '#ffe9a8', 30); night++; nightStart(); } g.hud(`Night ${night}  Oil ${Math.ceil(oil)}s`);
+    },
+    draw() {
+      const c = g.c, fl = phase === 'flicker' ? (Math.sin(g.t * 70) > 0 ? .25 : 1) : 1, k = d / goal, H = Math.sin(bob) * 5; g.rect(-30, -30, 510, 860, 0, '#050409'); c.save(); c.translate(0, H); const VX = 225, VY = 360;
+      const far = 46 + k * 42; for (let i = 9; i >= 0; i--) { const z = i - d / 6 % 1, s = 1 / (.32 + Math.max(-.2, z) * .5), w = 74 * s, h = 118 * s; if (w < far) continue; const v = Math.max(0, 1 - z / 8.5) * fl, col = (r, q, b) => `rgb(${r * v | 0},${q * v | 0},${b * v | 0})`; c.fillStyle = col(74, 50, 58); c.beginPath(); c.rect(VX - 900, VY - 900, 1800, 1800); c.rect(VX - w, VY - h, w * 2, h * 2); c.fill('evenodd'); c.fillStyle = col(96, 62, 48); c.fillRect(VX - w, VY + h, w * 2, 14 * s); g.rect(VX - w - 5 * s, VY - h, 5 * s, h * 2, 0, col(130, 92, 66)); g.rect(VX + w, VY - h, 5 * s, h * 2, 0, col(130, 92, 66)); if (((i + Math.floor(d / 6)) % 2) === 0) { g.rect(VX - w - 30 * s, VY - h * .35, 17 * s, h * .5, 2, col(168, 128, 70)); g.rect(VX + w + 13 * s, VY - h * .35, 17 * s, h * .5, 2, col(168, 128, 70)); g.rect(VX - w - 27 * s, VY - h * .31, 11 * s, h * .42, 1, col(38, 48, 60)); g.rect(VX + w + 16 * s, VY - h * .31, 11 * s, h * .42, 1, col(38, 48, 60)); } }
+      g.rect(VX - far, VY - far * 1.6, far * 2, far * 3.2, 0, '#0b0810'); g.rect(VX - far * .5, VY - far * .35, far, far * 1.95, 3, `rgba(70,120,110,${.55 * fl})`); g.rect(VX - far * .32, VY - far * .95, far * .64, far * .26, 3, '#2fae62'); g.text('Exit', VX, VY - far * .81, far * .19, '#eafff2');
+      const s = far / 46 * (gone ? 1 + gone * 9 : 1.05), t = look; c.save(); c.translate(VX, VY + far * .25); c.scale(s, s); g.oval(0, 62, 26, 5, 'rgba(0,0,0,.6)'); g.poly([[-13, -26], [13, -26], [23, 62], [-23, 62]], '#110d17'); g.line(-13, -18, -24, 34, '#110d17', 7); g.line(13, -18, 24, 34, '#110d17', 7); for (const q of [-1, 1]) for (let i = -1; i < 2; i++) g.line(q * 24, 34, q * 24 + i * 4, 46, '#110d17', 2.4); g.oval(0, -42, 14, 19, t > .1 ? '#cfc4b4' : '#17121d'); g.oval(0, -52, 16, 11, '#110d17'); if (t > .1) { g.oval(-5.5, -42, 3.6 * t, 4.8 * t, '#0a0608'); g.oval(5.5, -42, 3.6 * t, 4.8 * t, '#0a0608'); g.circ(-5.5, -42, 1.7 * t, '#ff5b3a'); g.circ(5.5, -42, 1.7 * t, '#ff5b3a'); g.oval(0, -30, 3 + (gone ? 4 : 0), 1.4 + (gone ? 8 : 0), '#0a0608'); } c.restore(); c.restore();
+      const q = c.createRadialGradient(225, 420, 60, 225, 420, 470); q.addColorStop(0, 'rgba(255,190,90,.10)'); q.addColorStop(.45, 'rgba(5,4,9,.25)'); q.addColorStop(1, `rgba(5,4,9,${.93 - fl * .06})`); c.fillStyle = q; c.fillRect(-30, -30, 510, 860); if (t > .1) g.rect(-30, -30, 510, 860, 0, `rgba(160,20,20,${.17 * t})`);
+      const ly = 690 - H * 1.6; g.circ(340, ly, 74, `rgba(255,190,90,${.16 * fl})`); g.rect(318, ly - 34, 44, 62, 8, `rgba(255,214,130,${.35 + .4 * fl})`, '#6b4a2a', 5); g.oval(340, ly + 8, 8, 14 * fl + 3, '#fff3c4'); g.rect(312, ly + 24, 56, 12, 4, '#6b4a2a'); g.poly([[318, ly - 34], [362, ly - 34], [350, ly - 50], [330, ly - 50]], '#6b4a2a'); g.oval(352, ly + 70, 24, 40, '#7a5340', .3);
+      g.rect(45, 40, 360, 12, 6, 'rgba(255,255,255,.14)'); g.rect(45, 40, 360 * Math.min(1, k), 12, 6, '#ffd98a'); if (!gone) g.text(phase === 'look' ? "DON'T MOVE" : phase === 'flicker' ? 'Let go!' : g.t < 6 ? 'Hold to walk' : '', 225, 92, phase === 'look' ? 36 : 28, phase === 'look' ? '#ff6b5a' : '#ffe9a8');
+    },
+  };
+});
