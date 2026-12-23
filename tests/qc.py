@@ -96,7 +96,7 @@ def game(t, i):
         if t.ev(f"(()=>{{const b=BOTS['{i}'],g=KA.g,T=KA.test;for(let k=0;k<60&&g.state==='playing';k++){{if(b.fail)b.fail(KA.peek,T,g);T.step(4);}}return g.state}})()") == "over": over = True; break
     c["game_over"] = over
     for _ in range(40):
-        if not over or t.ev("!!document.querySelector('#overlay .final')"): break
+        if not over or t.ev("!document.querySelector('#overlay').hidden && !!document.querySelector('#overlay .final')"): break
         time.sleep(.2)
     c["over_screen"] = t.ev("!document.querySelector('#overlay').hidden && !!document.querySelector('#overlay .final') && !!document.querySelector('#overlay [data-act=share]')"); t.png(SH / f"{i}-over.png")
     c["best_saved"] = t.ev(f"KA.best('{i}')") > 0; links = t.ev("[...document.querySelectorAll('#overlay a')].map(a=>a.getAttribute('href')).join()"); c["over_links"] = "../../" in links and links.count("../") >= 3
