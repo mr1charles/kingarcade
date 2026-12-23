@@ -2,7 +2,7 @@
 """Make cover pictures and social cards from real play pictures (tests/shots/*-play.png, made by tests/qc.py)."""
 import html, json, pathlib, subprocess, tempfile
 R = pathlib.Path(__file__).resolve().parent.parent; G = json.loads((R / "data/games.json").read_text()); SH = R / "tests/shots"
-MID = {"dont-move": .42, "ring-thief": .5, "spot-kick": .42, "circle-snob": .6, "tuk-tuk-dash": .66, "pancake-panic": .6, "moon-merge": .62, "rooftop-goose": .58, "lemon-empire": .32}   # height of the best part of the picture
+MID = {"dont-move": .42, "ring-thief": .5, "spot-kick": .42, "circle-snob": .6, "tuk-tuk-dash": .66, "pancake-panic": .6, "moon-merge": .62, "rooftop-goose": .58, "lemon-empire": .32, "junk-mail": .66, "owl-hours": .43, "hop-knight": .4, "dont-drop-dave": .56, "tea-lander": .7, "long-cat": .64, "marble-drawer": .4}   # height of the best part of the picture
 have = [g for g in G if (SH / f"{g['id']}-play.png").exists()]
 for d in ("covers", "og"): (R / "assets" / d).mkdir(parents=True, exist_ok=True)
 for g in have:

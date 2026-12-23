@@ -23,6 +23,15 @@ Small, weird, free browser games. No download, no sign-up, no ads, no tracking.
 | [Moonwalk Mole](https://mr1charles.github.io/kingarcade/games/moonwalk-mole/) | Impossible | Hard | Space flips gravity |
 | [Glow Worms](https://mr1charles.github.io/kingarcade/games/glow-worms/) | Reflex | Medium | Arrow keys steer, hold Space to dash |
 | [Lemon Empire](https://mr1charles.github.io/kingarcade/games/lemon-empire/) | Idle | Easy | Space squeezes, 1 to 6 buy helpers |
+| [Junk Mail](https://mr1charles.github.io/kingarcade/games/junk-mail/) | Reflex | Medium | Arrow keys move, hold Space to cut |
+| [Owl Hours](https://mr1charles.github.io/kingarcade/games/owl-hours/) | Puzzle | Medium | Arrow keys move, Space taps |
+| [Hop Knight](https://mr1charles.github.io/kingarcade/games/hop-knight/) | Chess | Medium | Arrow keys move, Space hops |
+| [Don't Drop Dave](https://mr1charles.github.io/kingarcade/games/dont-drop-dave/) | Football | Hard | Space kicks, left and right arrows steer the kick |
+| [Tea Lander](https://mr1charles.github.io/kingarcade/games/tea-lander/) | Physics | Hard | Up arrow or Space blows steam, left and right steer |
+| [Long Cat](https://mr1charles.github.io/kingarcade/games/long-cat/) | Satisfying | Easy | Left and right arrows move, Space throws |
+| [Marble Drawer](https://mr1charles.github.io/kingarcade/games/marble-drawer/) | Satisfying | Easy | Left and right arrows aim, Space drops |
+| [Mow Zone](https://mr1charles.github.io/kingarcade/games/mow-zone/) | Reflex | Hard | Arrow keys steer, Space stops |
+| [Sleeping Dogs](https://mr1charles.github.io/kingarcade/games/sleeping-dogs/) | Puzzle | Medium | Arrow keys move, Space digs, F marks |
 <!--/games-->
 
 Every game also works with mouse or touch. On all games P or Esc pauses, R restarts and M mutes.
