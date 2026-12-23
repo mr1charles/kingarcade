@@ -2,7 +2,7 @@
 
 - Live site: https://mr1charles.github.io/kingarcade/
 - Repository: https://github.com/mr1charles/kingarcade
-- Ideas researched: 27 ([RESEARCH.md](RESEARCH.md)). Games built: 16. QC: [QC.md](QC.md).
+- Ideas researched: 27 ([RESEARCH.md](RESEARCH.md)). Games built: 25. QC: [QC.md](QC.md).
 
 ## Built
 
@@ -24,6 +24,15 @@
 | Moonwalk Mole | Impossible | Live, passed QC | https://mr1charles.github.io/kingarcade/games/moonwalk-mole/ |
 | Glow Worms | Reflex | Live, passed QC | https://mr1charles.github.io/kingarcade/games/glow-worms/ |
 | Lemon Empire | Idle | Live, passed QC | https://mr1charles.github.io/kingarcade/games/lemon-empire/ |
+| Junk Mail | Reflex | Live, passed QC | https://mr1charles.github.io/kingarcade/games/junk-mail/ |
+| Owl Hours | Puzzle | Live, passed QC | https://mr1charles.github.io/kingarcade/games/owl-hours/ |
+| Hop Knight | Chess | Live, passed QC | https://mr1charles.github.io/kingarcade/games/hop-knight/ |
+| Don't Drop Dave | Football | Live, passed QC | https://mr1charles.github.io/kingarcade/games/dont-drop-dave/ |
+| Tea Lander | Physics | Live, passed QC | https://mr1charles.github.io/kingarcade/games/tea-lander/ |
+| Long Cat | Satisfying | Live, passed QC | https://mr1charles.github.io/kingarcade/games/long-cat/ |
+| Marble Drawer | Satisfying | Live, passed QC | https://mr1charles.github.io/kingarcade/games/marble-drawer/ |
+| Mow Zone | Reflex | Live, passed QC | https://mr1charles.github.io/kingarcade/games/mow-zone/ |
+| Sleeping Dogs | Puzzle | Live, passed QC | https://mr1charles.github.io/kingarcade/games/sleeping-dogs/ |
 
 ## Known limits
 
@@ -35,13 +44,9 @@
 
 ## Next games
 
-1. Letter slicing in a post office (reflex)
-2. Sleepy owls (lights puzzle)
-3. Sinking islands (knight puzzle, chess)
-4. Egg juggling (football)
-5. Teapot landing (physics)
-6. Brick breaker with a cat
-7. Kitchen drawer pinball (satisfying)
-8. Snail on a skateboard (draw a track)
-9. Lawn and bees (claim the area)
-10. Garden digging with sleeping dogs (puzzle)
+1. Snail on a skateboard (draw a track)
+2. Second racing game: shopping trolley downhill
+3. Second idle game: a sleepy bakery
+4. Second horror game: count the shadows
+5. Second football game: free kick curve
+6. Chess puzzle rush with original positions

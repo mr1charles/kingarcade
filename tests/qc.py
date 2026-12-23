@@ -53,8 +53,8 @@ class Tab:
     def go(s, path):
         s.loaded = False; s.cdp("Page.navigate", url=A.base + path)
         for _ in range(400):
-            s.pump(); s.ev("1")
-            if s.loaded and not s.paused: break
+            s.pump(); h = s.cdp("Page.getNavigationHistory")   # not Runtime.evaluate: that can hang while the page changes
+            if s.loaded and not s.paused and h["entries"][h["currentIndex"]]["url"] == A.base + path and s.ev("document.readyState") == "complete": break   # the first tab's blank page also fires a load event
             time.sleep(.05)
         assert s.loaded, "page did not load"; time.sleep(.3)
     def size(s, w, h, mob): s.cdp("Emulation.setDeviceMetricsOverride", width=w, height=h, deviceScaleFactor=2 if mob else 1, mobile=mob); s.cdp("Emulation.setTouchEmulationEnabled", enabled=mob, maxTouchPoints=5 if mob else 1)

@@ -174,31 +174,121 @@ Film the real game on a phone. No fake scores. Show the address in the last 3 se
 - **YouTube description:** Lemon Empire: Squeeze one lemon. Then own the moon. Play free: https://mr1charles.github.io/kingarcade/games/lemon-empire/ #browsergame #freegames #idlegame #mobilegame #KingArcade
 - **X post:** I started with one lemon. Lemon Empire, free in your browser: https://mr1charles.github.io/kingarcade/games/lemon-empire/
 
+### Junk Mail
+
+- **0 to 2 s, on screen and spoken:** "Cut the junk. Do not touch the love letter."
+- **2 to 18 s, show:** Slice a row of adverts, then clip a pink letter by mistake.
+- **18 to 25 s:** "I just ended a relationship. Free on KingArcade. Link: mr1charles.github.io/kingarcade"
+- **TikTok and Instagram caption:** Cut the junk. Do not touch the love letter. Junk Mail is free in your browser, no download. What did you score? #browsergame #freegames #reflexgame #mobilegame #KingArcade
+- **YouTube Shorts title:** Cut the junk. Do not touch the love letter | Junk Mail
+- **YouTube description:** Junk Mail: Cut the adverts. Save the love letters. Play free: https://mr1charles.github.io/kingarcade/games/junk-mail/ #browsergame #freegames #reflexgame #mobilegame #KingArcade
+- **X post:** Cut the junk. Do not touch the love letter. Junk Mail, free in your browser: https://mr1charles.github.io/kingarcade/games/junk-mail/
+
+### Owl Hours
+
+- **0 to 2 s, on screen and spoken:** "One tap wakes the neighbors too."
+- **2 to 18 s, show:** Tap a few owls, make it worse, then solve it with the last tap.
+- **18 to 25 s:** "Shhh. They are finally asleep. Free on KingArcade. Link: mr1charles.github.io/kingarcade"
+- **TikTok and Instagram caption:** One tap wakes the neighbors too. Owl Hours is free in your browser, no download. What did you score? #browsergame #freegames #puzzlegame #mobilegame #KingArcade
+- **YouTube Shorts title:** One tap wakes the neighbors too | Owl Hours
+- **YouTube description:** Owl Hours: Wake one owl and the neighbors wake too. Play free: https://mr1charles.github.io/kingarcade/games/owl-hours/ #browsergame #freegames #puzzlegame #mobilegame #KingArcade
+- **X post:** One tap wakes the neighbors too. Owl Hours, free in your browser: https://mr1charles.github.io/kingarcade/games/owl-hours/
+
+### Hop Knight
+
+- **0 to 2 s, on screen and spoken:** "A chess knight, but the board sinks."
+- **2 to 18 s, show:** Hop across the islands, then get stuck with one left.
+- **18 to 25 s:** "One island. One. Free on KingArcade. Link: mr1charles.github.io/kingarcade"
+- **TikTok and Instagram caption:** A chess knight, but the board sinks. Hop Knight is free in your browser, no download. What did you score? #browsergame #freegames #chess #mobilegame #KingArcade
+- **YouTube Shorts title:** A chess knight, but the board sinks | Hop Knight
+- **YouTube description:** Hop Knight: A chess knight on islands that sink. Play free: https://mr1charles.github.io/kingarcade/games/hop-knight/ #browsergame #freegames #chess #mobilegame #KingArcade
+- **X post:** A chess knight, but the board sinks. Hop Knight, free in your browser: https://mr1charles.github.io/kingarcade/games/hop-knight/
+
+### Don't Drop Dave
+
+- **0 to 2 s, on screen and spoken:** "This egg is called Dave. Do not drop him."
+- **2 to 18 s, show:** Kick Dave ten times, juggle the next thing, then miss.
+- **18 to 25 s:** "Dave is an omelette now. Free on KingArcade. Link: mr1charles.github.io/kingarcade"
+- **TikTok and Instagram caption:** This egg is called Dave. Do not drop him. Don't Drop Dave is free in your browser, no download. What did you score? #browsergame #freegames #football #mobilegame #KingArcade
+- **YouTube Shorts title:** This egg is called Dave. Do not drop him | Don't Drop Dave
+- **YouTube description:** Don't Drop Dave: Dave is an egg. Good luck. Play free: https://mr1charles.github.io/kingarcade/games/dont-drop-dave/ #browsergame #freegames #football #mobilegame #KingArcade
+- **X post:** This egg is called Dave. Do not drop him. Don't Drop Dave, free in your browser: https://mr1charles.github.io/kingarcade/games/dont-drop-dave/
+
+### Tea Lander
+
+- **0 to 2 s, on screen and spoken:** "Land the teapot. Gently."
+- **2 to 18 s, show:** One soft landing, one bullseye, then come in far too fast.
+- **18 to 25 s:** "It was my favorite teapot. Free on KingArcade. Link: mr1charles.github.io/kingarcade"
+- **TikTok and Instagram caption:** Land the teapot. Gently. Tea Lander is free in your browser, no download. What did you score? #browsergame #freegames #physicsgame #mobilegame #KingArcade
+- **YouTube Shorts title:** Land the teapot. Gently | Tea Lander
+- **YouTube description:** Tea Lander: Land a flying teapot without breaking it. Play free: https://mr1charles.github.io/kingarcade/games/tea-lander/ #browsergame #freegames #physicsgame #mobilegame #KingArcade
+- **X post:** Land the teapot. Gently. Tea Lander, free in your browser: https://mr1charles.github.io/kingarcade/games/tea-lander/
+
+### Long Cat
+
+- **0 to 2 s, on screen and spoken:** "You are a cat. There are cups on a shelf."
+- **2 to 18 s, show:** Break a full row, catch a fish, show the very long cat.
+- **18 to 25 s:** "I would do it again. Free on KingArcade. Link: mr1charles.github.io/kingarcade"
+- **TikTok and Instagram caption:** You are a cat. There are cups on a shelf. Long Cat is free in your browser, no download. What did you score? #browsergame #freegames #satisfying #mobilegame #KingArcade
+- **YouTube Shorts title:** You are a cat. There are cups on a shelf | Long Cat
+- **YouTube description:** Long Cat: Knock every cup off the shelf. You are a cat. Play free: https://mr1charles.github.io/kingarcade/games/long-cat/ #browsergame #freegames #satisfying #mobilegame #KingArcade
+- **X post:** You are a cat. There are cups on a shelf. Long Cat, free in your browser: https://mr1charles.github.io/kingarcade/games/long-cat/
+
+### Marble Drawer
+
+- **0 to 2 s, on screen and spoken:** "One marble. Listen to this."
+- **2 to 18 s, show:** Drop one marble that lights up a long chain, sound on.
+- **18 to 25 s:** "That last orange button was personal. Free on KingArcade. Link: mr1charles.github.io/kingarcade"
+- **TikTok and Instagram caption:** One marble. Listen to this. Marble Drawer is free in your browser, no download. What did you score? #browsergame #freegames #satisfying #mobilegame #KingArcade
+- **YouTube Shorts title:** One marble. Listen to this | Marble Drawer
+- **YouTube description:** Marble Drawer: One marble, one messy drawer, great noises. Play free: https://mr1charles.github.io/kingarcade/games/marble-drawer/ #browsergame #freegames #satisfying #mobilegame #KingArcade
+- **X post:** One marble. Listen to this. Marble Drawer, free in your browser: https://mr1charles.github.io/kingarcade/games/marble-drawer/
+
+### Mow Zone
+
+- **0 to 2 s, on screen and spoken:** "Mow the lawn. Do not annoy the bees."
+- **2 to 18 s, show:** Claim a small corner, get greedy with a big one, get stung.
+- **18 to 25 s:** "I got greedy. Free on KingArcade. Link: mr1charles.github.io/kingarcade"
+- **TikTok and Instagram caption:** Mow the lawn. Do not annoy the bees. Mow Zone is free in your browser, no download. What did you score? #browsergame #freegames #reflexgame #mobilegame #KingArcade
+- **YouTube Shorts title:** Mow the lawn. Do not annoy the bees | Mow Zone
+- **YouTube description:** Mow Zone: Fence off the lawn before the bees notice. Play free: https://mr1charles.github.io/kingarcade/games/mow-zone/ #browsergame #freegames #reflexgame #mobilegame #KingArcade
+- **X post:** Mow the lawn. Do not annoy the bees. Mow Zone, free in your browser: https://mr1charles.github.io/kingarcade/games/mow-zone/
+
+### Sleeping Dogs
+
+- **0 to 2 s, on screen and spoken:** "Every number is a warning. There are dogs under here."
+- **2 to 18 s, show:** Open a big area with one dig, mark a dog, then wake one up.
+- **18 to 25 s:** "He was having such a nice nap. Free on KingArcade. Link: mr1charles.github.io/kingarcade"
+- **TikTok and Instagram caption:** Every number is a warning. There are dogs under here. Sleeping Dogs is free in your browser, no download. What did you score? #browsergame #freegames #puzzlegame #mobilegame #KingArcade
+- **YouTube Shorts title:** Every number is a warning. There are dogs under here | Sleeping Dogs
+- **YouTube description:** Sleeping Dogs: Dig the garden. Do not wake a dog. Play free: https://mr1charles.github.io/kingarcade/games/sleeping-dogs/ #browsergame #freegames #puzzlegame #mobilegame #KingArcade
+- **X post:** Every number is a warning. There are dogs under here. Sleeping Dogs, free in your browser: https://mr1charles.github.io/kingarcade/games/sleeping-dogs/
+
 ## Launch post for X
 
-I made a website full of small, weird games. A raccoon thief, a goose with stolen bread, a rude art critic. 16 games, free, no download, no ads: https://mr1charles.github.io/kingarcade/
+I made a website full of small, weird games. A raccoon thief, a goose with stolen bread, a rude art critic. 25 games, free, no download, no ads: https://mr1charles.github.io/kingarcade/
 
 ## Reddit draft (for a subreddit that allows self-promotion, such as r/WebGames; read its rules first)
 
-**Title:** I made 16 small browser games with no ads and no sign-up
+**Title:** I made 25 small browser games with no ads and no sign-up
 
-Hi. I made this site, so this is self-promotion. It has 16 short games that run in the browser on phone or computer. I built them with help from an AI coding tool. The ideas are based on known types of games (merge, runner, timing), with new themes and my own twists. I would like honest feedback, mostly on difficulty: which game is too hard, and which one bored you? https://mr1charles.github.io/kingarcade/
+Hi. I made this site, so this is self-promotion. It has 25 short games that run in the browser on phone or computer. I built them with help from an AI coding tool. The ideas are based on known types of games (merge, runner, timing), with new themes and my own twists. I would like honest feedback, mostly on difficulty: which game is too hard, and which one bored you? https://mr1charles.github.io/kingarcade/
 
 ## Discord draft (only in channels for sharing projects)
 
-I made a small arcade site with 16 free browser games. My favorite is Circle Snob: you draw a circle and an art critic insults you. Tell me what breaks: https://mr1charles.github.io/kingarcade/
+I made a small arcade site with 25 free browser games. My favorite is Circle Snob: you draw a circle and an art critic insults you. Tell me what breaks: https://mr1charles.github.io/kingarcade/
 
 ## Product Hunt draft
 
 - **Name:** KingArcade
 - **Tagline:** Small weird browser games, free and with no sign-up
-- **Description:** 16 short games for phone and desktop: merge moons, dodge traffic in a tuk tuk, freeze when the lamp flickers, or let a critic judge your circle. No ads, no accounts, no tracking. Scores stay in your browser.
+- **Description:** 25 short games for phone and desktop: merge moons, dodge traffic in a tuk tuk, freeze when the lamp flickers, or let a critic judge your circle. No ads, no accounts, no tracking. Scores stay in your browser.
 - **First comment:** I wanted games that load at once and end in two minutes. They are plain JavaScript and the code is public. Which one should get more levels?
 
 ## itch.io draft
 
 - **Title:** KingArcade
-- **Short text:** 16 tiny browser games. One tap, two minutes, no download.
+- **Short text:** 25 tiny browser games. One tap, two minutes, no download.
 - **Type:** HTML, free. **Tags:** arcade, one-button, minimalist, casual, short, 2D
 - **AI disclosure:** say yes for code and graphics; itch.io asks for this.
 
@@ -206,7 +296,7 @@ I made a small arcade site with 16 free browser games. My favorite is Circle Sno
 
 | Week | New game | Video idea |
 |---|---|---|
-| 1 | Launch with 16 games | One video per day, start with Circle Snob, Don't Move, Moon Merge |
+| 1 | Launch with 25 games | One video per day, start with Circle Snob, Don't Move, Moon Merge |
 | 2 | Letter slicing (post office) | "Bills go in the bin" |
 | 3 | Sleepy owls (lights puzzle) | "Do not wake them all" |
 | 4 | Sinking islands (knight puzzle) | "Can you move like a knight?" |
