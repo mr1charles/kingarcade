@@ -51,11 +51,13 @@ class Tab:
         if "exceptionDetails" in r: raise RuntimeError(json.dumps(r["exceptionDetails"])[:600])
         return r["result"].get("value")
     def go(s, path):
-        s.loaded = False; s.cdp("Page.navigate", url=A.base + path)
-        for _ in range(400):
-            s.pump(); h = s.cdp("Page.getNavigationHistory")   # not Runtime.evaluate: that can hang while the page changes
-            if s.loaded and not s.paused and h["entries"][h["currentIndex"]]["url"] == A.base + path and s.ev("document.readyState") == "complete": break   # the first tab's blank page also fires a load event
-            time.sleep(.05)
+        s.paused.clear(); s.cdp("Page.navigate", url=A.base + path); s.loaded = False   # navigate answers once the new page is in, so an old page's load event does not count
+        end = time.time() + 60
+        while time.time() < end and not (s.loaded and not s.paused):   # only listen here: commands can fail or hang while the page changes
+            s.pump()
+            try: r = json.loads(s.ws.recv(timeout=.2))
+            except TimeoutError: continue
+            if "method" in r: s.on(r)
         assert s.loaded, "page did not load"; time.sleep(.3)
     def size(s, w, h, mob): s.cdp("Emulation.setDeviceMetricsOverride", width=w, height=h, deviceScaleFactor=2 if mob else 1, mobile=mob); s.cdp("Emulation.setTouchEmulationEnabled", enabled=mob, maxTouchPoints=5 if mob else 1)
     def mid(s, sel): return s.ev(f"(()=>{{const e=document.querySelector({json.dumps(sel)});const r=e.getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2]}})()")

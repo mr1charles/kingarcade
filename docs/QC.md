@@ -5,22 +5,31 @@ Tested on the live site https://mr1charles.github.io/kingarcade/ on 2026-12-22 w
 | Page | Result | Checks passed | Best bot score | Failed checks |
 |---|---|---|---|---|
 | Homepage | PASS | 15 of 15 |  |  |
-| Moon Merge | PASS | 21 of 21 | 1270 |  |
-| Tuk Tuk Dash | PASS | 21 of 21 | 384 |  |
-| Don't Move | PASS | 21 of 21 | 130 |  |
+| Moon Merge | PASS | 21 of 21 | 1536 |  |
+| Tuk Tuk Dash | PASS | 21 of 21 | 382 |  |
+| Don't Move | PASS | 21 of 21 | 134 |  |
 | Circle Snob | PASS | 21 of 21 | 194 |  |
-| Pawn Storm | PASS | 21 of 21 | 160 |  |
+| Pawn Storm | PASS | 21 of 21 | 215 |  |
 | Spot Kick | PASS | 21 of 21 | 6 |  |
 | Loophole | PASS | 21 of 21 | 10 |  |
 | Grime Time | PASS | 21 of 21 | 183 |  |
 | Pancake Panic | PASS | 21 of 21 | 118 |  |
-| Window Watch | PASS | 21 of 21 | 172 |  |
-| Soup Flies | PASS | 21 of 21 | 110 |  |
-| Rooftop Goose | PASS | 21 of 21 | 200 |  |
-| Ring Thief | PASS | 21 of 21 | 32 |  |
-| Moonwalk Mole | PASS | 21 of 21 | 123 |  |
-| Glow Worms | PASS | 21 of 21 | 31 |  |
+| Window Watch | PASS | 21 of 21 | 242 |  |
+| Soup Flies | PASS | 21 of 21 | 388 |  |
+| Rooftop Goose | PASS | 21 of 21 | 205 |  |
+| Ring Thief | PASS | 21 of 21 | 30 |  |
+| Moonwalk Mole | PASS | 21 of 21 | 118 |  |
+| Glow Worms | PASS | 21 of 21 | 60 |  |
 | Lemon Empire | PASS | 21 of 21 | 5864 |  |
+| Junk Mail | PASS | 21 of 21 | 52 |  |
+| Owl Hours | PASS | 21 of 21 | 140 |  |
+| Hop Knight | PASS | 21 of 21 | 87 |  |
+| Don't Drop Dave | PASS | 21 of 21 | 6 |  |
+| Tea Lander | PASS | 21 of 21 | 107 |  |
+| Long Cat | PASS | 21 of 21 | 8 |  |
+| Marble Drawer | PASS | 21 of 21 | 45 |  |
+| Mow Zone | PASS | 21 of 21 | 18 |  |
+| Sleeping Dogs | PASS | 21 of 21 | 154 |  |
 
 ## What each game test does
 
